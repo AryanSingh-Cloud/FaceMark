@@ -1,0 +1,46 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+out/
+target/
+
+# IDE-specific (VS Code, IntelliJ, Eclipse)
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# MySQL config (if exists)
+db_config.py
+*.sql
+
+# Environment variables
+.env
+*.env
+
+# Images/Videos (optional - if large or not needed in repo)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+# Face dataset (to avoid uploading personal data)
+dataset/
+trained_model.yml
